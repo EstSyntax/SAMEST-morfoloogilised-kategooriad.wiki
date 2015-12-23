@@ -1,1 +1,23 @@
-tühi
+# Grammatilised kategooriad / Grammatical categories
+
+## käändsõna / declinable word
+
+### arv / number
+     Sg  ainsus  singular
+     Pl  mitmus  plural
+
+### käänded
+    Nom   nimetav                 nominative   part, maja pardid, majad
+    Gen   omastav                 genitive     pardi, maja partide, majade
+    Par   osastav                 partitive    parti, maja parte, maju
+    Ill   sisseütlev (ka lühike)  illative     pardisse, majasse; p'arti, majja partidesse, majadesse
+    Ine   seesütlev               inessive     pardis, majas partides, majades
+    Ela   seestütlev              elative      pardist, majast partidest, majadest
+    All   alaleütlev              allative     pardile, majale partidele, majadele
+    Ade   alalütlev               adessive     pardil, majal partidel, majadel
+    Abl   alaltütlev              ablative     pardilt, majalt partidelt, majadelt
+    Tra   saav                    translative  pardiks, majaks partideks, majadeks
+    Trm   rajav                   terminative  pardini, majani partideni, majadeni
+    Ess   olev                    essive       pardina, majana partidena, majadena
+    Abe   ilmaütlev               abessive     pardita, majata partideta, majadeta
+    Com   kaasaütlev              comitative   pardiga, majaga partidega, majadega
